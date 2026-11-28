@@ -186,6 +186,7 @@
 | **Supermemory** | 31,884 | Open-source memory engine and API for long-term AI context | [Repo](https://github.com/supermemoryai/supermemory) |
 | **Beads** | 29,181 | Open-source, git-backed, dependency-aware issue tracker for project memory | [Repo](https://github.com/steveyegge/beads) |
 | **Hyperconsciousness** | 10 | Developer-alpha encrypted, append-only knowledge store with Rust CLI, MCP, and scoped expiring grants | [Repo](https://github.com/louis030195/hyperconsciousness) |
+| **Cloud Alter Ego** | - | Git-synced Markdown memory and journal template for Codex and Claude Code | [Repo](https://github.com/SebastiaanBoon/cloud-alter-ego) |
 
 ---
 
