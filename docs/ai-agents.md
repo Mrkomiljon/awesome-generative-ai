@@ -249,6 +249,7 @@
 
 | Tool | Stars | Description | Links |
 |:---|:---|:---|:---|
+| **Whiteboard AI Tutor** | 580 | Animated lesson replay and a maintainer benchmark of model-generated explanations and diagrams | [Repo](https://github.com/molly554/whiteboard-ai-tutor) |
 | **AgentBench** | 3,836 | Benchmark for evaluating LLM agents | [Repo](https://github.com/THUDM/AgentBench) |
 | **OmniDocBench** | 2,198 | Benchmark for document understanding and LLM document QA | [Repo](https://github.com/opendatalab/OmniDocBench) |
 | **AgentOps** | 5,975 | Observability and evaluation for AI agents | [Repo](https://github.com/AgentOps-AI/agentops) |
