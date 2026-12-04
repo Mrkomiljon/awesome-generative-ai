@@ -98,6 +98,7 @@
 - **[Pixonara](https://pixonara.com)** - Freemium browser workspace for AI images and short video clips
 - **[Seedream 5.5](https://seedream5-5.net/)** - Browser AI image generator and editor with reference-photo guidance and in-image text editing
 - **[MakeImg](https://makeimg.ai/)** - Browser AI photo generator: text prompt or reference photo to image with 11 models and free daily credits
+- **[FreeAIGenerator](https://freeaigenerator.ai/?utm_source=awesome-generative-ai-mrk)** - Free browser AI image generator with an MP4 trimmer; one free image per browser every 30 days, no account required
 
 ### Specialized Models
 - **ControlNet** - Controllable generation
