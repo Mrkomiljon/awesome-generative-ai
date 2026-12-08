@@ -218,6 +218,12 @@
 - **Platform**: Postman platform
 - **Best for**: API development and testing
 
+### [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp)
+- **Type**: Prepaid payments & digital commerce MCP
+- **Features**: Keyless docs MCP (`imbawallet.com/mcp/docs`), Ed25519-signed prepaid spend MCP (`imbawallet.com/mcp/spend`), virtual Visa/Mastercard cards, 150+ country travel eSIMs, 20,000+ gift cards, zero crypto-withdrawal endpoints
+- **Platform**: Streamable HTTP and local stdio (`@imba_wallet/agent-mcp-docs`, `@imba_wallet/agent-mcp`)
+- **Best for**: Autonomous AI agent spending with strict prepaid budget isolation
+
 ---
 
 ## Art and Creative Tools
