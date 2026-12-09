@@ -322,6 +322,7 @@
 | **Guidance** | 21,834 | Programming paradigm for enhanced control in model generation | [Repo](https://github.com/guidance-ai/guidance) |
 | **NeMo Guardrails** | 7,669 | Open-source toolkit for programmable guardrails | [Repo](https://github.com/NVIDIA/NeMo-Guardrails) |
 | **IvyCheck** | 3 | API for real-time AI application safety checks | [Repo](https://github.com/ivycheck/ivycheck-python-sdk) |
+| **ZAL** | - | Statically typed agent workflow language checking capabilities, secrets, and budgets (BSL 1.1 source-available) | [Repo](https://github.com/ZerologCH/zal) |
 
 ---
 
