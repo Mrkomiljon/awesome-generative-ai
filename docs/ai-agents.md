@@ -21,16 +21,16 @@
 
 | Rank | Agent | Stars | Organization | Description | Links |
 |:---|:---|:---|:---|:---|:---|
-| 28,156 | **AutoGPT** | 188,357 | Significant-Gravitas | Accessible AI tools for building and using AI agents | [Repo](https://github.com/Significant-Gravitas/AutoGPT) |
-| 162,190 | **Ollama** | 189,583 | Ollama | Tool for running large language models locally | [Repo](https://github.com/ollama/ollama) |
-| 126,273 | **LangChain** | 150,520 | LangChain AI | Framework enabling context-aware reasoning applications | [Repo](https://github.com/langchain-ai/langchain) |
-| 72,094 | **Lobe Chat** | 86,524 | LobeHub | Open-source UI framework for ChatGPT/LLM-based chat apps | [Repo](https://github.com/lobehub/lobe-chat) |
-| 67,644 | **OpenDevin** | 95,137 | OpenDevin | Open-source autonomous AI software engineer | [Repo](https://github.com/OpenDevin/OpenDevin) |
-| 62,078 | **Open Interpreter** | 69,038 | OpenInterpreter | Coding agent enabling language models to execute code locally | [Repo](https://github.com/OpenInterpreter/open-interpreter) |
-| 64,025 | **MetaGPT** | 71,593 | Geekan | Multi-agent framework enabling GPT collaboration | [Repo](https://github.com/geekan/MetaGPT) |
-| 57,104 | **PrivateGPT** | 57,666 | Zylon AI | Secure, offline-capable AI tool for querying documents | [Repo](https://github.com/zylon-ai/private-gpt) |
-| 55,210 | **GPT Engineer** | 54,919 | GPT Engineer Org | AI-powered tool for natural language software specification | [Repo](https://github.com/gpt-engineer-org/gpt-engineer) |
-| 54,392 | **AutoGen** | 61,976 | Microsoft | Multi-agent conversation framework for LLM applications | [Repo](https://github.com/microsoft/autogen) |
+| 28,156 | **AutoGPT** | 188,385 | Significant-Gravitas | Accessible AI tools for building and using AI agents | [Repo](https://github.com/Significant-Gravitas/AutoGPT) |
+| 162,190 | **Ollama** | 189,711 | Ollama | Tool for running large language models locally | [Repo](https://github.com/ollama/ollama) |
+| 126,273 | **LangChain** | 150,586 | LangChain AI | Framework enabling context-aware reasoning applications | [Repo](https://github.com/langchain-ai/langchain) |
+| 72,094 | **Lobe Chat** | 86,559 | LobeHub | Open-source UI framework for ChatGPT/LLM-based chat apps | [Repo](https://github.com/lobehub/lobe-chat) |
+| 67,644 | **OpenDevin** | 95,213 | OpenDevin | Open-source autonomous AI software engineer | [Repo](https://github.com/OpenDevin/OpenDevin) |
+| 62,078 | **Open Interpreter** | 69,046 | OpenInterpreter | Coding agent enabling language models to execute code locally | [Repo](https://github.com/OpenInterpreter/open-interpreter) |
+| 64,025 | **MetaGPT** | 71,600 | Geekan | Multi-agent framework enabling GPT collaboration | [Repo](https://github.com/geekan/MetaGPT) |
+| 57,104 | **PrivateGPT** | 57,671 | Zylon AI | Secure, offline-capable AI tool for querying documents | [Repo](https://github.com/zylon-ai/private-gpt) |
+| 55,210 | **GPT Engineer** | 54,920 | GPT Engineer Org | AI-powered tool for natural language software specification | [Repo](https://github.com/gpt-engineer-org/gpt-engineer) |
+| 54,392 | **AutoGen** | 61,982 | Microsoft | Multi-agent conversation framework for LLM applications | [Repo](https://github.com/microsoft/autogen) |
 
 ---
 
@@ -38,15 +38,15 @@
 
 | Agent | Stars | Organization | Description | Links |
 |:---|:---|:---|:---|:---|
-| **Flowise** | 55,607 | FlowiseAI | Drag-and-drop interface for AI workflows | [Repo](https://github.com/FlowiseAI/Flowise) |
-| **FastChat** | 39,550 | LM-SYS | Platform for training, serving, and evaluating LLM chatbots | [Repo](https://github.com/lm-sys/FastChat) |
-| **Cal.ai** | 50,664 | Cal.com | Open-source AI scheduling assistant | [Repo](https://github.com/calcom/cal.com/tree/main/apps/ai) |
-| **Aider** | 50,399 | Paul Gauthier | Command-line tool for AI-assisted pair programming | [Repo](https://github.com/paul-gauthier/aider) |
-| **Jan** | 46,520 | JanHQ | Open-source ChatGPT alternative that operates offline | [Repo](https://github.com/janhq/jan) |
-| **CrewAI** | 61,627 | Jo찾o Moura | Framework for orchestrating role-playing AI agents | [Repo](https://github.com/joaomdmoura/crewai) |
-| **AgentGPT** | 36,264 | Reworkd | Configure and deploy autonomous AI agents | [Repo](https://github.com/reworkd/AgentGPT) |
-| **GPT Pilot** | 33,626 | Pythagora | Open-source AI developer tool | [Repo](https://github.com/Pythagora-io/gpt-pilot) |
-| **Tabby** | 33,940 | TabbyML | Self-hosted, open-source AI coding assistant | [Repo](https://github.com/TabbyML/tabby) |
+| **Flowise** | 55,610 | FlowiseAI | Drag-and-drop interface for AI workflows | [Repo](https://github.com/FlowiseAI/Flowise) |
+| **FastChat** | 39,551 | LM-SYS | Platform for training, serving, and evaluating LLM chatbots | [Repo](https://github.com/lm-sys/FastChat) |
+| **Cal.ai** | 50,699 | Cal.com | Open-source AI scheduling assistant | [Repo](https://github.com/calcom/cal.com/tree/main/apps/ai) |
+| **Aider** | 50,409 | Paul Gauthier | Command-line tool for AI-assisted pair programming | [Repo](https://github.com/paul-gauthier/aider) |
+| **Jan** | 46,553 | JanHQ | Open-source ChatGPT alternative that operates offline | [Repo](https://github.com/janhq/jan) |
+| **CrewAI** | 61,650 | Jo찾o Moura | Framework for orchestrating role-playing AI agents | [Repo](https://github.com/joaomdmoura/crewai) |
+| **AgentGPT** | 36,265 | Reworkd | Configure and deploy autonomous AI agents | [Repo](https://github.com/reworkd/AgentGPT) |
+| **GPT Pilot** | 33,625 | Pythagora | Open-source AI developer tool | [Repo](https://github.com/Pythagora-io/gpt-pilot) |
+| **Tabby** | 33,945 | TabbyML | Self-hosted, open-source AI coding assistant | [Repo](https://github.com/TabbyML/tabby) |
 
 ---
 
@@ -56,22 +56,22 @@
 
 | Agent | Stars | Description | Links |
 |:---|:---|:---|:---|
-| **SWE-agent** | 20,943 | Software engineering agent for GitHub repositories | [Repo](https://github.com/princeton-nlp/SWE-agent) |
+| **SWE-agent** | 20,953 | Software engineering agent for GitHub repositories | [Repo](https://github.com/princeton-nlp/SWE-agent) |
 | **Sweep** | 7,697 | AI tool that transforms GitHub issues into pull requests | [Repo](https://github.com/sweepai/sweep) |
-| **Continue** | 36,638 | Open-source autopilot plugin for VS Code and JetBrains | [Repo](https://github.com/continuedev/continue) |
-| **Bloop** | 9,471 | GPT-based coding assistant for codebase interactions | [Repo](https://github.com/BloopAI/bloop) |
+| **Continue** | 36,641 | Open-source autopilot plugin for VS Code and JetBrains | [Repo](https://github.com/continuedev/continue) |
+| **Bloop** | 9,472 | GPT-based coding assistant for codebase interactions | [Repo](https://github.com/BloopAI/bloop) |
 | **Cody** | 3,793 | AI coding assistant with enterprise features | [Repo](https://github.com/sourcegraph/cody) |
 
 ### **Research Agents**
 
 | Agent | Stars | Description | Links |
 |:---|:---|:---|:---|
-| **GPT Researcher** | 31,105 | AI-powered autonomous agent for online research | [Repo](https://github.com/assafelovic/gpt-researcher) |
+| **GPT Researcher** | 31,118 | AI-powered autonomous agent for online research | [Repo](https://github.com/assafelovic/gpt-researcher) |
 | **AI Researcher** | 953 | AI agent leveraging Claude for in-depth topic research | [Repo](https://github.com/mshumer/ai-researcher) |
-| **Perplexica** | 38,450 | Open-source search and research assistant | [Repo](https://github.com/ItzCrazyKns/Perplexica) |
-| **notebooklm-py** | 20,524 | Unofficial Python API and agentic skill for Google NotebookLM | [Repo](https://github.com/teng-lin/notebooklm-py) |
-| **BettaFish** | 42,895 | Multi-agent public-opinion analysis system for social-platform trend insights | [Repo](https://github.com/666ghj/BettaFish) |
-| **MiroFish** | 87,841 | Multi-agent swarm simulation engine for high-fidelity prediction workflows | [Repo](https://github.com/666ghj/MiroFish) |
+| **Perplexica** | 38,469 | Open-source search and research assistant | [Repo](https://github.com/ItzCrazyKns/Perplexica) |
+| **notebooklm-py** | 20,535 | Unofficial Python API and agentic skill for Google NotebookLM | [Repo](https://github.com/teng-lin/notebooklm-py) |
+| **BettaFish** | 42,901 | Multi-agent public-opinion analysis system for social-platform trend insights | [Repo](https://github.com/666ghj/BettaFish) |
+| **MiroFish** | 87,960 | Multi-agent swarm simulation engine for high-fidelity prediction workflows | [Repo](https://github.com/666ghj/MiroFish) |
 | **Tavily** | - | Comprehensive research assistant with Search API for LLMs | [Website](https://tavily.com/) |
 | **Aomni** | - | AI agent for researching prospective customers | [Website](https://www.aomni.com/) |
 
@@ -79,17 +79,17 @@
 
 | Agent | Stars | Description | Links |
 |:---|:---|:---|:---|
-| **PentestAgent** | 3,365 | AI agent framework for black-box security testing, bug bounty, red-team, and penetration testing workflows | [Repo](https://github.com/GH05TCREW/pentestagent) |
-| **pentagi** | 35,899 | Fully autonomous multi-agent system for complex penetration testing and offensive security workflows | [Repo](https://github.com/vxcontrol/pentagi) |
-| **rea** | 493,146 | Agent-driven reverse engineering from app behavior down to native binaries | [Repo](https://github.com/morluto/rea) |
+| **PentestAgent** | 3,367 | AI agent framework for black-box security testing, bug bounty, red-team, and penetration testing workflows | [Repo](https://github.com/GH05TCREW/pentestagent) |
+| **pentagi** | 35,953 | Fully autonomous multi-agent system for complex penetration testing and offensive security workflows | [Repo](https://github.com/vxcontrol/pentagi) |
+| **rea** | 494,320 | Agent-driven reverse engineering from app behavior down to native binaries | [Repo](https://github.com/morluto/rea) |
 
 ### **Finance Agents**
 
 | Agent | Stars | Description | Links |
 |:---|:---|:---|:---|
-| **Dexter** | 28,067 | Open-source financial research agent for data-backed analysis | [Repo](https://github.com/virattt/dexter) |
-| **FinRobot** | 8,547 | Open-source agent platform for financial analysis with LLMs | [Repo](https://github.com/AI4Finance-Foundation/FinRobot) |
-| **TradingAgents** | 125,778 | Multi-agent trading framework that mirrors real-world trading firms with analyst, researcher, trader, and risk roles | [Repo](https://github.com/TauricResearch/TradingAgents) |
+| **Dexter** | 28,071 | Open-source financial research agent for data-backed analysis | [Repo](https://github.com/virattt/dexter) |
+| **FinRobot** | 8,553 | Open-source agent platform for financial analysis with LLMs | [Repo](https://github.com/AI4Finance-Foundation/FinRobot) |
+| **TradingAgents** | 125,878 | Multi-agent trading framework that mirrors real-world trading firms with analyst, researcher, trader, and risk roles | [Repo](https://github.com/TauricResearch/TradingAgents) |
 
 ### **Content Agents**
 
@@ -98,7 +98,7 @@
 | **Breatic** | 37 | Collaborative documents and media canvas with human-reviewed creative agent proposals (source-available). | [Repo](https://github.com/orime-org/breatic) |
 | **ShortGPT** | 8,252 | AI-powered framework for automating content creation | [Repo](https://github.com/RayVentura/ShortGPT) |
 | **GPT Newspaper** | 1,374 | Autonomous agent for creating personalized newspapers | [Repo](https://github.com/rotemweiss/gpt-newspaper) |
-| **MoneyPrinterV2** | 32,687 | Automation app for YouTube Shorts, Twitter bots, affiliate workflows, and AI-assisted online content monetization | [Repo](https://github.com/FujiwaraChoki/MoneyPrinterV2) |
+| **MoneyPrinterV2** | 32,696 | Automation app for YouTube Shorts, Twitter bots, affiliate workflows, and AI-assisted online content monetization | [Repo](https://github.com/FujiwaraChoki/MoneyPrinterV2) |
 | **ShortX** | - | AI-powered video automation platform for social media | [Website](https://shortx.ai/) |
 | **ChartGPT** | - | AI-driven services for table summarization and charting | [Website](https://chartgpt.io) |
 
@@ -106,9 +106,9 @@
 
 | Agent | Stars | Description | Links |
 |:---|:---|:---|:---|
-| **OpenClaw** | 395,844 | Personal AI assistant for any OS and platform | [Repo](https://github.com/openclaw/openclaw) |
-| **ZeroClaw** | 33,711 | Open-source personal AI assistant for cross-platform workflows | [Repo](https://github.com/zeroclaw-labs/zeroclaw) |
-| **Orkas** | 7,703 | Open-source, local-first desktop workforce whose Commander coordinates specialist agents through one conversation. | [Repo](https://github.com/Orkas-AI/Orkas) |
+| **OpenClaw** | 395,907 | Personal AI assistant for any OS and platform | [Repo](https://github.com/openclaw/openclaw) |
+| **ZeroClaw** | 33,721 | Open-source personal AI assistant for cross-platform workflows | [Repo](https://github.com/zeroclaw-labs/zeroclaw) |
+| **Orkas** | 7,712 | Open-source, local-first desktop workforce whose Commander coordinates specialist agents through one conversation. | [Repo](https://github.com/Orkas-AI/Orkas) |
 
 ### **Voice Agents**
 
@@ -125,32 +125,32 @@
 
 | Framework | Stars | Description | Links |
 |:---|:---|:---|:---|
-| **LangGraph** | 45,994 | Python library for stateful, multi-actor applications with LLMs | [Repo](https://github.com/langchain-ai/langgraph) |
+| **LangGraph** | 46,045 | Python library for stateful, multi-actor applications with LLMs | [Repo](https://github.com/langchain-ai/langgraph) |
 | **Langroid** | 4,157 | Multi-agent programming framework for LLM applications | [Repo](https://github.com/langroid/langroid) |
-| **AReaL** | 5,956 | Asynchronous RL training system for LLM reasoning and agents | [Repo](https://github.com/inclusionAI/AReaL) |
-| **SuperAGI** | 17,766 | Open-source framework for autonomous AI agents | [Repo](https://github.com/TransformerOptimus/SuperAGI) |
-| **XAgent** | 8,542 | Open-source autonomous agent for complex task solving | [Repo](https://github.com/OpenBMB/XAgent) |
-| **BabyAGI** | 22,361 | AI-powered task management system with OpenAI | [Repo](https://github.com/yoheinakajima/babyagi) |
-| **ChatDev** | 34,944 | Virtual software company with intelligent agents | [Repo](https://github.com/OpenBMB/ChatDev) |
-| **CAMEL** | 18,095 | Communicative agents for mind exploration | [Repo](https://github.com/camel-ai/camel) |
-| **Qwen-Agent** | 17,314 | Agent framework from QwenLM for building tool-using LLM agents | [Repo](https://github.com/QwenLM/Qwen-Agent) |
-| **AgentVerse** | 5,175 | Multi-LLM agent framework for various applications | [Repo](https://github.com/OpenBMB/AgentVerse) |
-| **AgentCPM** | 833 | OpenBMB multi-agent framework built around CPM models and tooling | [Repo](https://github.com/OpenBMB/AgentCPM) |
-| **Swarms** | 7,429 | Multi-agent collaboration for production applications | [Repo](https://github.com/kyegomez/swarms) |
-| **Agno** | 43,427 | Agent framework for building multi-agent systems and tools | [Repo](https://github.com/agno-agi/agno) |
-| **hermes-agent** | 269,162 | Self-improving agent with memory, skills, automation, and multi-channel runtime | [Repo](https://github.com/NousResearch/hermes-agent) |
-| **PraisonAI** | 9,873 | Low-code framework leveraging AutoGen and CrewAI | [Repo](https://github.com/MervinPraison/PraisonAI) |
-| **TaskingAI** | 5,408 | Platform for AI-native app development | [Repo](https://github.com/TaskingAI/TaskingAI) |
-| **Superpowers** | 334,752 | Open-source skills library and workflow system for coding agents | [Repo](https://github.com/obra/superpowers) |
-| **Deer-Flow** | 86,259 | Flow-based orchestration framework for agent workflows | [Repo](https://github.com/bytedance/deer-flow) |
-| **CoPaw** | 38,585 | Agent framework and orchestration toolkit from AgentScope AI | [Repo](https://github.com/agentscope-ai/CoPaw) |
-| **Hive** | 11,207 | Framework for building and coordinating production AI agents | [Repo](https://github.com/aden-hive/hive) |
-| **agency-agents** | 173,601 | Python toolkit for orchestrating multi-agent workflows | [Repo](https://github.com/msitarzewski/agency-agents) |
-| **Daytona** | 71,173 | Development environment manager for agentic coding workflows | [Repo](https://github.com/daytonaio/daytona) |
-| **XState** | 30,619 | State machines and actor model for orchestrating agent flows | [Repo](https://github.com/statelyai/xstate) |
-| **OpenRAG** | 4,710 | Open-source RAG framework for building retrieval pipelines and agentic QA systems | [Repo](https://github.com/langflow-ai/openrag) |
-| **InsForge** | 13,382 | Open-source framework and toolkit for building AI-agent workflows | [Repo](https://github.com/InsForge/InsForge) |
-| **Paperclip** | 120,376 | Open-source app for managing and coordinating AI agents at work | [Repo](https://github.com/paperclipai/paperclip) |
+| **AReaL** | 5,958 | Asynchronous RL training system for LLM reasoning and agents | [Repo](https://github.com/inclusionAI/AReaL) |
+| **SuperAGI** | 17,767 | Open-source framework for autonomous AI agents | [Repo](https://github.com/TransformerOptimus/SuperAGI) |
+| **XAgent** | 8,544 | Open-source autonomous agent for complex task solving | [Repo](https://github.com/OpenBMB/XAgent) |
+| **BabyAGI** | 22,362 | AI-powered task management system with OpenAI | [Repo](https://github.com/yoheinakajima/babyagi) |
+| **ChatDev** | 34,951 | Virtual software company with intelligent agents | [Repo](https://github.com/OpenBMB/ChatDev) |
+| **CAMEL** | 18,101 | Communicative agents for mind exploration | [Repo](https://github.com/camel-ai/camel) |
+| **Qwen-Agent** | 17,322 | Agent framework from QwenLM for building tool-using LLM agents | [Repo](https://github.com/QwenLM/Qwen-Agent) |
+| **AgentVerse** | 5,176 | Multi-LLM agent framework for various applications | [Repo](https://github.com/OpenBMB/AgentVerse) |
+| **AgentCPM** | 834 | OpenBMB multi-agent framework built around CPM models and tooling | [Repo](https://github.com/OpenBMB/AgentCPM) |
+| **Swarms** | 7,433 | Multi-agent collaboration for production applications | [Repo](https://github.com/kyegomez/swarms) |
+| **Agno** | 43,438 | Agent framework for building multi-agent systems and tools | [Repo](https://github.com/agno-agi/agno) |
+| **hermes-agent** | 269,550 | Self-improving agent with memory, skills, automation, and multi-channel runtime | [Repo](https://github.com/NousResearch/hermes-agent) |
+| **PraisonAI** | 9,883 | Low-code framework leveraging AutoGen and CrewAI | [Repo](https://github.com/MervinPraison/PraisonAI) |
+| **TaskingAI** | 5,406 | Platform for AI-native app development | [Repo](https://github.com/TaskingAI/TaskingAI) |
+| **Superpowers** | 335,292 | Open-source skills library and workflow system for coding agents | [Repo](https://github.com/obra/superpowers) |
+| **Deer-Flow** | 86,300 | Flow-based orchestration framework for agent workflows | [Repo](https://github.com/bytedance/deer-flow) |
+| **CoPaw** | 38,626 | Agent framework and orchestration toolkit from AgentScope AI | [Repo](https://github.com/agentscope-ai/CoPaw) |
+| **Hive** | 11,211 | Framework for building and coordinating production AI agents | [Repo](https://github.com/aden-hive/hive) |
+| **agency-agents** | 173,813 | Python toolkit for orchestrating multi-agent workflows | [Repo](https://github.com/msitarzewski/agency-agents) |
+| **Daytona** | 71,171 | Development environment manager for agentic coding workflows | [Repo](https://github.com/daytonaio/daytona) |
+| **XState** | 30,626 | State machines and actor model for orchestrating agent flows | [Repo](https://github.com/statelyai/xstate) |
+| **OpenRAG** | 4,714 | Open-source RAG framework for building retrieval pipelines and agentic QA systems | [Repo](https://github.com/langflow-ai/openrag) |
+| **InsForge** | 13,380 | Open-source framework and toolkit for building AI-agent workflows | [Repo](https://github.com/InsForge/InsForge) |
+| **Paperclip** | 120,638 | Open-source app for managing and coordinating AI agents at work | [Repo](https://github.com/paperclipai/paperclip) |
 | **Tale** | 50 | Self-hosted workspace where teams assign tasks to AI agents and review results | [Repo](https://github.com/tale-project/tale) |
 
 ---
@@ -159,32 +159,32 @@
 
 | System | Stars | Description | Links |
 |:---|:---|:---|:---|
-| **MemGPT** | 25,683 | Customizable AI chatbot with self-editing memory | [Repo](https://github.com/cpacker/MemGPT) |
-| **Letta** | 25,683 | Agent framework with long-term memory (MemGPT successor) | [Repo](https://github.com/letta-ai/letta) |
-| **Zep** | 5,043 | Long-term memory service for AI assistants | [Repo](https://github.com/getzep/zep) |
-| **LocalGPT** | 22,184 | Private document interactions with local LLMs | [Repo](https://github.com/PromtEngineer/localGPT) |
+| **MemGPT** | 25,691 | Customizable AI chatbot with self-editing memory | [Repo](https://github.com/cpacker/MemGPT) |
+| **Letta** | 25,691 | Agent framework with long-term memory (MemGPT successor) | [Repo](https://github.com/letta-ai/letta) |
+| **Zep** | 5,042 | Long-term memory service for AI assistants | [Repo](https://github.com/getzep/zep) |
+| **LocalGPT** | 22,185 | Private document interactions with local LLMs | [Repo](https://github.com/PromtEngineer/localGPT) |
 | **pdfGPT** | 7,165 | Chat with PDF documents using retrieval-augmented pipelines | [Repo](https://github.com/bhaskatripathi/pdfGPT) |
 | **LoopGPT** | 1,459 | Modular auto-GPT framework with plug-and-play API | [Repo](https://github.com/farizrahman1/loopgpt) |
-| **OpenRecall** | 2,980 | Open-source, privacy-focused digital memory tool | [Repo](https://github.com/openrecall/openrecall) |
+| **OpenRecall** | 2,981 | Open-source, privacy-focused digital memory tool | [Repo](https://github.com/openrecall/openrecall) |
 | **LiveRecall** | 167 | Open-source alternative to Microsoft's Recall | [Repo](https://github.com/VedankPurohit/LiveRecall) |
-| **MemMachine** | 3,101 | Memory engine for long-term agent context | [Repo](https://github.com/MemMachine/MemMachine) |
-| **Cognee** | 33,891 | Memory and retrieval system for LLM apps | [Repo](https://github.com/topoteretes/cognee) |
-| **Graphiti** | 33,391 | Knowledge graph memory engine for agent context | [Repo](https://github.com/getzep/graphiti) |
-| **LightRAG** | 41,072 | Lightweight RAG framework for retrieval pipelines | [Repo](https://github.com/HKUDS/LightRAG) |
-| **nanobot** | 50,631 | Lightweight agent/RAG bot framework from HKUDS | [Repo](https://github.com/HKUDS/nanobot) |
-| **UltraRAG** | 5,764 | RAG framework focused on long-context retrieval and reranking | [Repo](https://github.com/OpenBMB/UltraRAG) |
-| **Engram** | 4,869 | Long-term memory store for LLM agents | [Repo](https://github.com/deepseek-ai/Engram) |
-| **claude-mem** | 122,201 | Claude Code plugin for persistent memory compression and context recall across sessions | [Repo](https://github.com/thedotmack/claude-mem) |
-| **mem0** | 70,214 | Open-source memory layer for LLM apps | [Repo](https://github.com/mem0ai/mem0) |
-| **memU** | 14,670 | Memory system for persistent user profiles and long-term personalization | [Repo](https://github.com/NevaMind-AI/memU) |
-| **RAGFlow** | 95,305 | RAG workflow engine for document retrieval | [Repo](https://github.com/infiniflow/ragflow) |
-| **Anything-LLM** | 68,997 | All-in-one LLM app for private docs and chat | [Repo](https://github.com/Mintplex-Labs/anything-llm) |
-| **memvid** | 17,459 | Memory system using video-focused retrieval | [Repo](https://github.com/memvid/memvid) |
-| **Acontext** | 3,690 | Context store for agent memory and recall | [Repo](https://github.com/memodb-io/Acontext) |
-| **Trilium** | 39,370 | Personal knowledge base for long-term notes | [Repo](https://github.com/TriliumNext/Trilium) |
-| **Memos** | 64,945 | Open-source, self-hosted knowledge management and note-taking platform | [Repo](https://github.com/usememos/memos) |
-| **Supermemory** | 32,131 | Open-source memory engine and API for long-term AI context | [Repo](https://github.com/supermemoryai/supermemory) |
-| **Beads** | 29,483 | Open-source, git-backed, dependency-aware issue tracker for project memory | [Repo](https://github.com/steveyegge/beads) |
+| **MemMachine** | 3,102 | Memory engine for long-term agent context | [Repo](https://github.com/MemMachine/MemMachine) |
+| **Cognee** | 33,904 | Memory and retrieval system for LLM apps | [Repo](https://github.com/topoteretes/cognee) |
+| **Graphiti** | 33,425 | Knowledge graph memory engine for agent context | [Repo](https://github.com/getzep/graphiti) |
+| **LightRAG** | 41,088 | Lightweight RAG framework for retrieval pipelines | [Repo](https://github.com/HKUDS/LightRAG) |
+| **nanobot** | 50,653 | Lightweight agent/RAG bot framework from HKUDS | [Repo](https://github.com/HKUDS/nanobot) |
+| **UltraRAG** | 5,766 | RAG framework focused on long-context retrieval and reranking | [Repo](https://github.com/OpenBMB/UltraRAG) |
+| **Engram** | 4,871 | Long-term memory store for LLM agents | [Repo](https://github.com/deepseek-ai/Engram) |
+| **claude-mem** | 122,308 | Claude Code plugin for persistent memory compression and context recall across sessions | [Repo](https://github.com/thedotmack/claude-mem) |
+| **mem0** | 70,259 | Open-source memory layer for LLM apps | [Repo](https://github.com/mem0ai/mem0) |
+| **memU** | 14,669 | Memory system for persistent user profiles and long-term personalization | [Repo](https://github.com/NevaMind-AI/memU) |
+| **RAGFlow** | 95,362 | RAG workflow engine for document retrieval | [Repo](https://github.com/infiniflow/ragflow) |
+| **Anything-LLM** | 69,030 | All-in-one LLM app for private docs and chat | [Repo](https://github.com/Mintplex-Labs/anything-llm) |
+| **memvid** | 17,461 | Memory system using video-focused retrieval | [Repo](https://github.com/memvid/memvid) |
+| **Acontext** | 3,691 | Context store for agent memory and recall | [Repo](https://github.com/memodb-io/Acontext) |
+| **Trilium** | 39,390 | Personal knowledge base for long-term notes | [Repo](https://github.com/TriliumNext/Trilium) |
+| **Memos** | 64,984 | Open-source, self-hosted knowledge management and note-taking platform | [Repo](https://github.com/usememos/memos) |
+| **Supermemory** | 32,150 | Open-source memory engine and API for long-term AI context | [Repo](https://github.com/supermemoryai/supermemory) |
+| **Beads** | 29,520 | Open-source, git-backed, dependency-aware issue tracker for project memory | [Repo](https://github.com/steveyegge/beads) |
 | **Hyperconsciousness** | 10 | Developer-alpha encrypted, append-only knowledge store with Rust CLI, MCP, and scoped expiring grants | [Repo](https://github.com/louis030195/hyperconsciousness) |
 
 ---
@@ -210,22 +210,22 @@
 | Agent | Stars | Description | Links |
 |:---|:---|:---|:---|
 | **Devin** | - | Fully autonomous AI software engineer | [Website](https://www.cognition-labs.com/introducing-devin) |
-| **Devika** | 19,543 | Open-source AI software engineer alternative | [Repo](https://github.com/stitionai/devika) |
+| **Devika** | 19,545 | Open-source AI software engineer alternative | [Repo](https://github.com/stitionai/devika) |
 | **Devon** | 3,449 | AI agent for code correction and completion | [Repo](https://github.com/entropy-research/Devon) |
 | **Cody** | 3,793 | AI coding assistant with enterprise features | [Repo](https://github.com/sourcegraph/cody) |
-| **agents** | 43,344 | Collection of agent patterns, prompts, and workflow examples | [Repo](https://github.com/wshobson/agents) |
-| **hello-agents** | 89,380 | Hands-on repository for learning and building AI agents | [Repo](https://github.com/datawhalechina/hello-agents) |
-| **AI Chatbot** | 21,102 | Full-stack Next.js AI chatbot starter by Vercel | [Repo](https://github.com/vercel/ai-chatbot) |
-| **Chatbot UI** | 33,295 | Open-source ChatGPT-style UI for LLM apps | [Repo](https://github.com/mckaywrigley/chatbot-ui) |
+| **agents** | 43,375 | Collection of agent patterns, prompts, and workflow examples | [Repo](https://github.com/wshobson/agents) |
+| **hello-agents** | 89,537 | Hands-on repository for learning and building AI agents | [Repo](https://github.com/datawhalechina/hello-agents) |
+| **AI Chatbot** | 21,109 | Full-stack Next.js AI chatbot starter by Vercel | [Repo](https://github.com/vercel/ai-chatbot) |
+| **Chatbot UI** | 33,297 | Open-source ChatGPT-style UI for LLM apps | [Repo](https://github.com/mckaywrigley/chatbot-ui) |
 | **crewAI-examples** | 6,169 | Example projects and templates for building agents with CrewAI | [Repo](https://github.com/crewAIInc/crewAI-examples) |
-| **nanochat** | 61,191 | Minimal LLM chat app / playground (Karpathy) | [Repo](https://github.com/karpathy/nanochat) |
+| **nanochat** | 61,215 | Minimal LLM chat app / playground (Karpathy) | [Repo](https://github.com/karpathy/nanochat) |
 | **vimGPT** | 2,671 | GPT integration with Vimium for web browsing | [Repo](https://github.com/ishan/vimGPT) |
 | **GPT Computer Assistant** | 7,973 | Unofficial app bringing ChatGPT functionality to Windows/Linux | [Repo](https://github.com/onuratakan/gpt-computer-assistant) |
-| **Claudian** | 16,216 | Obsidian plugin that embeds Claude Code as an in-vault AI collaborator | [Repo](https://github.com/YishenTu/claudian) |
-| **oh-my-claudecode** | 41,260 | Teams-first multi-agent orchestration layer for Claude Code with staged planning, execution, and verification workflows | [Repo](https://github.com/Yeachan-Heo/oh-my-claudecode) |
-| **OpenHands** | 95,137 | Open-source AI software development agent | [Repo](https://github.com/OpenHands/OpenHands) |
-| **Agent-S** | 13,139 | Autonomous agent for multi-step software tasks | [Repo](https://github.com/simular-ai/Agent-S) |
-| **Goose** | 57,431 | Open-source, local, extensible AI agent for automating engineering tasks | [Repo](https://github.com/block/goose) |
+| **Claudian** | 16,236 | Obsidian plugin that embeds Claude Code as an in-vault AI collaborator | [Repo](https://github.com/YishenTu/claudian) |
+| **oh-my-claudecode** | 41,279 | Teams-first multi-agent orchestration layer for Claude Code with staged planning, execution, and verification workflows | [Repo](https://github.com/Yeachan-Heo/oh-my-claudecode) |
+| **OpenHands** | 95,213 | Open-source AI software development agent | [Repo](https://github.com/OpenHands/OpenHands) |
+| **Agent-S** | 13,144 | Autonomous agent for multi-step software tasks | [Repo](https://github.com/simular-ai/Agent-S) |
+| **Goose** | 57,478 | Open-source, local, extensible AI agent for automating engineering tasks | [Repo](https://github.com/block/goose) |
 | **YYLO** | 69 | Command-line orchestrator for coding agents with typed task, validation, merge, and release-readiness boundaries | [Repo](https://github.com/yylo-dev/yylo) |
 
 ---
@@ -240,8 +240,8 @@
 | **AppAgent** | 6,932 | Mobile-friendly LLM-based multimodal agent | [Repo](https://github.com/mnotgod96/AppAgent) |
 | **NavAIGuide** | 116 | Extensible, mobile-friendly, multi-modal agentic framework | [Repo](https://github.com/francedot/NavAIGuide-TS) |
 | **Tarsier** | 1,768 | Utility library for enhancing web interaction for AI agents | [Repo](https://github.com/reworkd/tarsier) |
-| **browser-use** | 123,032 | LLM-driven browser automation toolkit | [Repo](https://github.com/browser-use/browser-use) |
-| **crawl4ai** | 88,638 | AI-first web crawler and scraper | [Repo](https://github.com/unclecode/crawl4ai) |
+| **browser-use** | 123,116 | LLM-driven browser automation toolkit | [Repo](https://github.com/browser-use/browser-use) |
+| **crawl4ai** | 88,681 | AI-first web crawler and scraper | [Repo](https://github.com/unclecode/crawl4ai) |
 
 ---
 
@@ -249,13 +249,13 @@
 
 | Tool | Stars | Description | Links |
 |:---|:---|:---|:---|
-| **AgentBench** | 3,846 | Benchmark for evaluating LLM agents | [Repo](https://github.com/THUDM/AgentBench) |
-| **OmniDocBench** | 2,215 | Benchmark for document understanding and LLM document QA | [Repo](https://github.com/opendatalab/OmniDocBench) |
-| **AgentOps** | 5,996 | Observability and evaluation for AI agents | [Repo](https://github.com/AgentOps-AI/agentops) |
+| **AgentBench** | 3,847 | Benchmark for evaluating LLM agents | [Repo](https://github.com/THUDM/AgentBench) |
+| **OmniDocBench** | 2,216 | Benchmark for document understanding and LLM document QA | [Repo](https://github.com/opendatalab/OmniDocBench) |
+| **AgentOps** | 5,998 | Observability and evaluation for AI agents | [Repo](https://github.com/AgentOps-AI/agentops) |
 | **LangSmith** | 1,087 | Debugging and monitoring for LLM applications | [Repo](https://github.com/langchain-ai/langsmith-sdk) |
-| **Helicone** | 6,308 | Observability platform for Language Learning Models | [Repo](https://github.com/Helicone/helicone) |
-| **LangFuse** | 38,355 | Open-source LLM engineering platform | [Repo](https://github.com/langfuse/langfuse) |
-| **MLflow** | 29,140 | Experiment tracking, model registry, and model evaluation | [Repo](https://github.com/mlflow/mlflow) |
+| **Helicone** | 6,313 | Observability platform for Language Learning Models | [Repo](https://github.com/Helicone/helicone) |
+| **LangFuse** | 38,403 | Open-source LLM engineering platform | [Repo](https://github.com/langfuse/langfuse) |
+| **MLflow** | 29,159 | Experiment tracking, model registry, and model evaluation | [Repo](https://github.com/mlflow/mlflow) |
 | **Context** | - | Tool for evaluating and analyzing products with LLMs | [Website](https://context.ai/) |
 | **Traces** | - | W&B Traces for AI agent observability | [Website](https://wandb.ai/site/traces) |
 | **Agent Harness** | 3 | Agent evaluation harness and test runner | [Repo](https://github.com/tripleyak/agent-harness) |
@@ -268,42 +268,42 @@
 
 | Tool | Stars | Description | Links |
 |:---|:---|:---|:---|
-| **Activepieces** | 25,952 | Open-source workflow automation for AI agents and apps | [Repo](https://github.com/activepieces/activepieces) |
-| **Composio** | 31,506 | Quick integration of 26,531+ tools for developers and agents | [Repo](https://github.com/ComposioHQ/composio) |
+| **Activepieces** | 25,970 | Open-source workflow automation for AI agents and apps | [Repo](https://github.com/activepieces/activepieces) |
+| **Composio** | 31,520 | Quick integration of 26,531+ tools for developers and agents | [Repo](https://github.com/ComposioHQ/composio) |
 | **TypeChat** | 8,694 | Library for building natural language interfaces | [Repo](https://github.com/microsoft/TypeChat) |
 | **NPI** | 230 | Open-source platform providing tool-use APIs for AI agents | [Repo](https://github.com/npi-ai/npi) |
-| **python-telegram-bot** | 29,634 | Python framework for building Telegram bots with async APIs | [Repo](https://github.com/python-telegram-bot/python-telegram-bot) |
-| **learn-claude-code (Skill Loading)** | 81,431 | Guide to Claude Code skill loading patterns and workflow design | [Docs](https://github.com/shareAI-lab/learn-claude-code/blob/main/docs/en/s05-skill-loading.md) |
-| **Project N.O.M.A.D.** | 45,095 | Offline-first knowledge and education server with local AI, maps, and content tools | [Repo](https://github.com/Crosstalk-Solutions/project-nomad) |
-| **Pandoc** | 47,287 | Universal document converter useful for agent content workflows | [Repo](https://github.com/jgm/pandoc) |
+| **python-telegram-bot** | 29,640 | Python framework for building Telegram bots with async APIs | [Repo](https://github.com/python-telegram-bot/python-telegram-bot) |
+| **learn-claude-code (Skill Loading)** | 81,489 | Guide to Claude Code skill loading patterns and workflow design | [Docs](https://github.com/shareAI-lab/learn-claude-code/blob/main/docs/en/s05-skill-loading.md) |
+| **Project N.O.M.A.D.** | 45,141 | Offline-first knowledge and education server with local AI, maps, and content tools | [Repo](https://github.com/Crosstalk-Solutions/project-nomad) |
+| **Pandoc** | 47,308 | Universal document converter useful for agent content workflows | [Repo](https://github.com/jgm/pandoc) |
 | **Tools by Taskade** | - | Custom AI agents with web search and computational tools | [Docs](https://help.taskade.com/en/articles/8958457-custom-ai-agents) |
-| **LiteLLM** | 64,730 | LLM gateway/proxy for multi-provider access | [Repo](https://github.com/BerriAI/litellm) |
-| **impeccable** | 123,864 | Frontend design skill pack and commands for AI coding tools | [Repo](https://github.com/pbakaus/impeccable) |
-| **andrej-karpathy-skills** | 239,350 | Single CLAUDE.md addressing LLM coding pitfalls observed by Andrej Karpathy | [Repo](https://github.com/multica-ai/andrej-karpathy-skills) |
-| **agent-skills** | 123,460 | Production-grade engineering skills for Claude Code, Codex, Cursor and other agents | [Repo](https://github.com/addyosmani/agent-skills) |
-| **diagram-design** | 80,642 | Agent skill generating 44 diagram types as self-contained HTML and SVG | [Repo](https://github.com/cathrynlavery/diagram-design) |
+| **LiteLLM** | 64,815 | LLM gateway/proxy for multi-provider access | [Repo](https://github.com/BerriAI/litellm) |
+| **impeccable** | 124,382 | Frontend design skill pack and commands for AI coding tools | [Repo](https://github.com/pbakaus/impeccable) |
+| **andrej-karpathy-skills** | 239,618 | Single CLAUDE.md addressing LLM coding pitfalls observed by Andrej Karpathy | [Repo](https://github.com/multica-ai/andrej-karpathy-skills) |
+| **agent-skills** | 123,697 | Production-grade engineering skills for Claude Code, Codex, Cursor and other agents | [Repo](https://github.com/addyosmani/agent-skills) |
+| **diagram-design** | 81,014 | Agent skill generating 44 diagram types as self-contained HTML and SVG | [Repo](https://github.com/cathrynlavery/diagram-design) |
 
 ### **Ops & Monitoring**
 
 | Tool | Stars | Description | Links |
 |:---|:---|:---|:---|
-| **Prometheus** | 68,315 | Metrics collection, time-series storage, and alerting | [Repo](https://github.com/prometheus/prometheus) |
-| **Uptime Kuma** | 95,345 | Self-hosted uptime monitoring and status pages | [Repo](https://github.com/louislam/uptime-kuma) |
-| **Huginn** | 50,736 | Self-hosted automation agents for monitoring and notifications | [Repo](https://github.com/huginn/huginn) |
-| **Trivy** | 40,089 | Security scanner for code, containers, IaC, and dependencies | [Repo](https://github.com/aquasecurity/trivy) |
-| **ccusage** | 19,784 | CLI utility for tracking and summarizing Claude Code usage | [Repo](https://github.com/ryoppippi/ccusage) |
-| **tokscale** | 5,972 | CLI and visualization dashboard for tracking token usage and costs across Claude Code, Codex, Cursor, Gemini, OpenCode, and other AI coding agents | [Repo](https://github.com/junhoyeo/tokscale) |
-| **Superset** | 17,276 | Open-source data exploration and dashboard platform for observability | [Repo](https://github.com/superset-sh/superset) |
-| **Glance** | 38,540 | Self-hosted dashboard for services and bookmarks | [Repo](https://github.com/glanceapp/glance) |
-| **Glances** | 34,073 | Cross-platform system monitoring (CLI + web UI) | [Repo](https://github.com/nicolargo/glances) |
+| **Prometheus** | 68,492 | Metrics collection, time-series storage, and alerting | [Repo](https://github.com/prometheus/prometheus) |
+| **Uptime Kuma** | 95,369 | Self-hosted uptime monitoring and status pages | [Repo](https://github.com/louislam/uptime-kuma) |
+| **Huginn** | 50,748 | Self-hosted automation agents for monitoring and notifications | [Repo](https://github.com/huginn/huginn) |
+| **Trivy** | 40,113 | Security scanner for code, containers, IaC, and dependencies | [Repo](https://github.com/aquasecurity/trivy) |
+| **ccusage** | 19,799 | CLI utility for tracking and summarizing Claude Code usage | [Repo](https://github.com/ryoppippi/ccusage) |
+| **tokscale** | 5,982 | CLI and visualization dashboard for tracking token usage and costs across Claude Code, Codex, Cursor, Gemini, OpenCode, and other AI coding agents | [Repo](https://github.com/junhoyeo/tokscale) |
+| **Superset** | 17,324 | Open-source data exploration and dashboard platform for observability | [Repo](https://github.com/superset-sh/superset) |
+| **Glance** | 38,561 | Self-hosted dashboard for services and bookmarks | [Repo](https://github.com/glanceapp/glance) |
+| **Glances** | 34,074 | Cross-platform system monitoring (CLI + web UI) | [Repo](https://github.com/nicolargo/glances) |
 
 ### **LLM Serving & Fine-tuning**
 
 | Tool | Stars | Description | Links |
 |:---|:---|:---|:---|
-| **LocalAI** | 50,751 | Open-source OpenAI-compatible server for running LLMs locally | [Repo](https://github.com/mudler/LocalAI) |
-| **new-api** | 53,172 | OpenAI-compatible API gateway for multiple LLM providers | [Repo](https://github.com/QuantumNous/new-api) |
-| **LlamaFactory** | 76,450 | LLM fine-tuning and training toolkit | [Repo](https://github.com/hiyouga/LlamaFactory) |
+| **LocalAI** | 50,770 | Open-source OpenAI-compatible server for running LLMs locally | [Repo](https://github.com/mudler/LocalAI) |
+| **new-api** | 53,252 | OpenAI-compatible API gateway for multiple LLM providers | [Repo](https://github.com/QuantumNous/new-api) |
+| **LlamaFactory** | 76,472 | LLM fine-tuning and training toolkit | [Repo](https://github.com/hiyouga/LlamaFactory) |
 
 ### **Structured Outputs**
 
@@ -311,16 +311,16 @@
 |:---|:---|:---|:---|
 | **Instructor** | 14,174 | Python library for structured outputs from LLMs | [Repo](https://github.com/jxnl/instructor) |
 | **Outlines** | 16,039 | Robust text generation library for agentic AI developers | [Repo](https://github.com/outlines-dev/outlines) |
-| **Pydantic** | 29,915 | Python library for data validation through type hints | [Repo](https://github.com/pydantic/pydantic) |
+| **Pydantic** | 29,930 | Python library for data validation through type hints | [Repo](https://github.com/pydantic/pydantic) |
 | **FuzzTypes** | 219 | Pydantic extension with autocorrecting annotation types | [Repo](https://github.com/genomoncology/FuzzTypes) |
 
 ### **Safety & Guardrails**
 
 | Tool | Stars | Description | Links |
 |:---|:---|:---|:---|
-| **Guardrails** | 7,676 | Python framework for building reliable AI applications | [Repo](https://github.com/guardrails-ai/guardrails) |
-| **Guidance** | 21,832 | Programming paradigm for enhanced control in model generation | [Repo](https://github.com/guidance-ai/guidance) |
-| **NeMo Guardrails** | 7,661 | Open-source toolkit for programmable guardrails | [Repo](https://github.com/NVIDIA/NeMo-Guardrails) |
+| **Guardrails** | 7,679 | Python framework for building reliable AI applications | [Repo](https://github.com/guardrails-ai/guardrails) |
+| **Guidance** | 21,834 | Programming paradigm for enhanced control in model generation | [Repo](https://github.com/guidance-ai/guidance) |
+| **NeMo Guardrails** | 7,669 | Open-source toolkit for programmable guardrails | [Repo](https://github.com/NVIDIA/NeMo-Guardrails) |
 | **IvyCheck** | 3 | API for real-time AI application safety checks | [Repo](https://github.com/ivycheck/ivycheck-python-sdk) |
 
 ---
