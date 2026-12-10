@@ -155,6 +155,7 @@ image = pipeline(
 - **[Voice Cloning](./voice-cloning.md)** - Voice synthesis
 - **[Emotion Recognition](./emotion-recognition.md)** - Audio emotion analysis
 - **[TTS Models](./tts.md)** - Text-to-speech synthesis
+- **[Bulk AI Image Prompt CSV Templates](https://github.com/glydzlz/bulk-ai-image-prompt-csv-templates)** - MIT-licensed CSV prompts for batch text-to-image and reference-image workflows.
 
 ---
 
