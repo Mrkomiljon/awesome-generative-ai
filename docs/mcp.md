@@ -260,6 +260,8 @@
 
 ---
 
+
+- [ViralForge](https://github.com/fendouai/ViralForge) - Local video structure analysis and editable project exports through MCP.
 ## Marketing and SEO
 
 ### [NotFair](https://github.com/nowork-studio/NotFair)
