@@ -8,6 +8,7 @@
 - [🤖 LLM APIs](#-llm-apis)
 - [🖼️ Image Generation APIs](#️-image-generation-apis)
 - [🎵 Audio & Speech APIs](#-audio--speech-apis)
+- **[Muart API](https://muart.ai/models)** - Unified multimodal AI API gateway and stateless MCP server for Seedance, Veo, Wan, Nano Banana, and GPT Image with flat pricing and $0 on failed runs
 - [🔧 Development Tools](#-development-tools)
 
 ---
