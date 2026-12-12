@@ -76,6 +76,7 @@ If you only open a few sections, start with these:
 - Best for: call agents, speech interfaces, dubbing, and voice cloning pipelines
 
 ### 3. Vision and Video Products
+- [PoseLoop](https://poseloop.app/trends) - Image-to-video AI studio for creating vertical motion trend videos with synced sound for TikTok, Reels, and Shorts.
 - Image generation: [text-to-image.md](./docs/text-to-image.md)
 - Talking avatars: [talking-head.md](./docs/talking-head.md)
 - Best for: creative tools, avatars, media generation, and synthetic presenters
