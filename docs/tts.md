@@ -334,3 +334,4 @@
 ---
 
 > Tip: Consider your use case (quality vs speed) and target platform when choosing a TTS model.
+- [Fine Voice](https://finevoice.org/) - Web-based AI text-to-speech, voice studio, and natural voiceover generator for podcasts, videos, and multilingual narration.
