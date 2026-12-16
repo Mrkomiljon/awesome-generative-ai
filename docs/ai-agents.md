@@ -282,6 +282,7 @@
 | **andrej-karpathy-skills** | 241,407 | Single CLAUDE.md addressing LLM coding pitfalls observed by Andrej Karpathy | [Repo](https://github.com/multica-ai/andrej-karpathy-skills) |
 | **agent-skills** | 124,970 | Production-grade engineering skills for Claude Code, Codex, Cursor and other agents | [Repo](https://github.com/addyosmani/agent-skills) |
 | **diagram-design** | 82,302 | Agent skill generating 44 diagram types as self-contained HTML and SVG | [Repo](https://github.com/cathrynlavery/diagram-design) |
+| **healthvietnam** | - | Five SKILL.md clinical workflows and zero-auth medical calculator MCP server | [Repo](https://github.com/healthvietnam/healthvietnam.com) |
 
 ### **Ops & Monitoring**
 
