@@ -218,6 +218,12 @@
 - **Platform**: Postman platform
 - **Best for**: API development and testing
 
+### [Knovum](https://github.com/madebyzan/knovum)
+- **Type**: Local knowledge workspace with a built-in MCP server
+- **Features**: Search notes, PDFs, scans and recordings, with cited passages
+- **Platform**: macOS and Windows desktop, loopback-only HTTP
+- **Best for**: Letting an assistant read your own material
+
 ---
 
 ## Art and Creative Tools
