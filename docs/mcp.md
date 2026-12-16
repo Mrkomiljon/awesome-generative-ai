@@ -258,6 +258,12 @@
 - **Platform**: TypeScript CLI and MCP server
 - **Best for**: Coding-agent video workflows
 
+### [Kling AI MCP](https://github.com/klingai-tech/claude-plugin)
+- **Type**: Official remote MCP server and Agent Skills for AI video and image generation
+- **Features**: Text-to-video, image-to-video, omni reference, motion control, image editing, and reusable Elements
+- **Platform**: Hosted remote MCP (OAuth 2.1 Streamable HTTP) and MIT plugin/skills
+- **Best for**: Generative video and image production from AI agents
+
 ---
 
 ## Marketing and SEO
