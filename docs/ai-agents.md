@@ -259,6 +259,7 @@
 | **Context** | - | Tool for evaluating and analyzing products with LLMs | [Website](https://context.ai/) |
 | **Traces** | - | W&B Traces for AI agent observability | [Website](https://wandb.ai/site/traces) |
 | **Agent Harness** | 3 | Agent evaluation harness and test runner | [Repo](https://github.com/tripleyak/agent-harness) |
+| **Momentum AI Tools** | - | Seven free browser-only AI agent governance tools with no sign-in | [Website](https://agents.needmomentum.com/ai-managed-agents/tools/) |
 
 ---
 
