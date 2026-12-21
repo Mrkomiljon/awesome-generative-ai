@@ -71,6 +71,12 @@
 - **Flexibility**: Modular pipelines
 - **Best for**: Rapid prototyping and creative workflows
 
+### [Nexior](https://github.com/AceDataCloud/Nexior)
+- **Type**: MIT-licensed self-hostable image workspace
+- **Features**: Reference-image generation, editing, and a creation history
+- **Dependency**: Ace Data Cloud API key and generation credits
+- **Best for**: Small teams that want a reusable browser UI for client drafts
+
 ### [igly.ai](https://igly.ai)
 - **Type**: AI image editing platform
 - **Features**: Background removal, inpainting, upscaling, and generative fill
