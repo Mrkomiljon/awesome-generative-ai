@@ -112,6 +112,13 @@
 
 ---
 
+### 🔷 **[APIMODELS](https://apimodels.app/)**
+- **Unified Multimodal Gateway** - Single API key for 100+ 3D, video, image, audio, and LLM models ([API Docs](https://apimodels.app/docs))
+- **7 Native 3D Mesh APIs** - Hunyuan 3D 3.6 & 3.6 Flash, Tripo H3.5/H3.1/P1/P2, and ByteDance Seed3D 3.0 with multi-view PBR up to 8K and GLB/OBJ/FBX/USDZ/3MF/STL export
+- **Open-Source ComfyUI Nodes** - Zero-VRAM [ComfyUI-APIMODELS](https://github.com/apimodels/ComfyUI-APIMODELS) custom node pack (MIT)
+
+---
+
 ## 💡 **Implementation Examples**
 
 ### Python - OpenAI API
