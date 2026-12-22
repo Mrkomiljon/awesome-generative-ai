@@ -90,6 +90,11 @@
 - **Features**: Voice cloning, voice design, dubbing, transcription and audiobooks in 646 languages
 - **Best for**: Private, offline voice production workflows
 
+### [FireVoice](https://github.com/fabwaseem/firevoice)
+- **Type**: Open-source desktop voice studio
+- **Features**: Voice cloning, text to speech, dubbing and transcription
+- **Best for**: Local voice production on Windows, macOS and Linux
+
 ---
 
 ## Research Papers
