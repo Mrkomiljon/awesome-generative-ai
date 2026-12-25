@@ -258,6 +258,12 @@
 - **Platform**: TypeScript CLI and MCP server
 - **Best for**: Coding-agent video workflows
 
+### [aivd.ai MCP Server](https://aivd.ai/api/mcp)
+- **Type**: Remote multi-model AI video generation MCP server
+- **Features**: List and compare AI video models (Kling 3.0, Sora 2, Veo 3.1, Hailuo 2.3, Seedance 2.0, Wan 2.6, Vidu Q3), estimate credit costs, and plan text-to-video / image-to-video workflows
+- **Platform**: Zero-auth Streamable HTTP remote endpoint (`https://aivd.ai/api/mcp`, discovery at `https://aivd.ai/.well-known/mcp.json`)
+- **Best for**: AI agents comparing video generation models, estimating production costs, and planning video workflows via [aivd.ai](https://aivd.ai)
+
 ---
 
 ## Marketing and SEO
