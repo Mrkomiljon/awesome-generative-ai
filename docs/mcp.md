@@ -252,6 +252,12 @@
 - **Platform**: MCP clients
 - **Best for**: Generative media workflows
 
+### [MartLLM MCP](https://martllm.com/docs/mcp)
+- **Type**: Media generation API integration
+- **Features**: Image, video, music and speech generation, model search, price quote before a call
+- **Platform**: MCP clients, keyless price tools at `/mcp/public`
+- **Best for**: Agents that generate media, with a per-call cost ceiling
+
 ### [OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio)
 - **Type**: Agent-driven video composition and editing
 - **Features**: Editable timelines, generation, automatic assembly
