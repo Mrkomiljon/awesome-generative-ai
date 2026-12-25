@@ -98,6 +98,7 @@
 - **[Pixonara](https://pixonara.com)** - Freemium browser workspace for AI images and short video clips
 - **[Seedream 5.5](https://seedream5-5.net/)** - Browser AI image generator and editor with reference-photo guidance and in-image text editing
 - **[MakeImg](https://makeimg.ai/)** - Browser AI photo generator: text prompt or reference photo to image with 11 models and free daily credits
+- **[Seeli.ai](https://seeli.ai/)** - Browser AI video and image studio with 0-credit storyboard planning, layered PSD export, Nano Banana 3, Qwen-Image 3.0, Seedream 5.5, Seedance 2.6/2.6 Flash, and 100 free starter credits
 
 ### Specialized Models
 - **ControlNet** - Controllable generation
