@@ -38,6 +38,11 @@
 - **Code Llama** - Code generation
 - **Llama 3** - Latest iteration
 
+### 🔷 **Seb AI**
+- **[Seb AI](https://sebaioffical.lovable.app)** - Free AI chat with no sign-up; free S1 Mini, S1, S1 Pro, S2, Coder and S3 models, premium S4 and S4.1, all trained by Seb AI Inc.
+- **API** - https://sebaioffical.lovable.app/api/sebaiapi ; tools and reasoning supported
+- **SebImage** - V1 free, V1.2 premium
+
 ---
 
 ## 🖼️ **Image Generation APIs**
