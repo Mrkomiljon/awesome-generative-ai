@@ -401,3 +401,7 @@ const result = await client.callTool({
 ---
 
 > **Tip**: MCP servers enable AI models to interact with external tools and services through a standardized protocol, making assistants more useful and more capable.
+
+### Marketing & AI Video Production
+
+- [NeoUGC MCP Server](https://neougc.com/mcp) - Remote Streamable HTTP MCP server & open-source [Agent Skills](https://github.com/neougc/agent-skills) for multi-model AI UGC video ad pricing quotes, script formulas, and reference ad remakes.
