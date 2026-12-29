@@ -152,6 +152,7 @@
 | **InsForge** | 13,411 | Open-source framework and toolkit for building AI-agent workflows | [Repo](https://github.com/InsForge/InsForge) |
 | **Paperclip** | 125,107 | Open-source app for managing and coordinating AI agents at work | [Repo](https://github.com/paperclipai/paperclip) |
 | **Tale** | 55 | Self-hosted workspace where teams assign tasks to AI agents and review results | [Repo](https://github.com/tale-project/tale) |
+| **Manor AI** | - | Builds AI agent workspaces for businesses, cloud or self-hosted | [Repo](https://github.com/manor-os/manor-ai) |
 
 ---
 
