@@ -274,6 +274,12 @@
 - **Platform**: Hosted remote MCP (OAuth or API key) or self-hosted (AGPL-3.0)
 - **Best for**: Creating and scheduling social media content from an AI agent
 
+### [BulkPublish](https://github.com/bulkpublish/bulkpublish-ai-toolkit)
+- **Type**: MCP server and agent skills for social media publishing
+- **Features**: Drafting, scheduling and publishing posts, media uploads, comments and analytics across 15 social networks
+- **Platform**: Hosted remote MCP or local npm package ([MIT-licensed toolkit](https://github.com/bulkpublish/bulkpublish-ai-toolkit))
+- **Best for**: Scheduling and publishing social media posts from an AI agent
+
 ---
 
 ## Aggregators and Frameworks
