@@ -61,6 +61,7 @@
 | **Continue** | 36,750 | Open-source autopilot plugin for VS Code and JetBrains | [Repo](https://github.com/continuedev/continue) |
 | **Bloop** | 9,460 | GPT-based coding assistant for codebase interactions | [Repo](https://github.com/BloopAI/bloop) |
 | **Cody** | 3,793 | AI coding assistant with enterprise features | [Repo](https://github.com/sourcegraph/cody) |
+| **Alook** | 1,715 | Open-source team chat workspace for local coding agents (Claude Code, Codex, OpenCode, Cursor CLI) | [Website](https://alook.ai) · [Repo](https://github.com/alookai/alook) |
 
 ### **Research Agents**
 
