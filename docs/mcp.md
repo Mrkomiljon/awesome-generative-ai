@@ -258,6 +258,12 @@
 - **Platform**: TypeScript CLI and MCP server
 - **Best for**: Coding-agent video workflows
 
+### [60db MCP](https://github.com/60db-ai/mcp)
+- **Type**: Voice AI MCP server (MIT)
+- **Features**: Text-to-speech, speech-to-text with diarization, voice cloning, agent memory
+- **Platform**: Node.js, hosted endpoint at https://mcp.60db.ai/mcp (OAuth)
+- **Best for**: Agents that need to speak, transcribe audio or clone voices
+
 ---
 
 ## Marketing and SEO
