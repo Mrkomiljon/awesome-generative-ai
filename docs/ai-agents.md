@@ -259,6 +259,7 @@
 | **Context** | - | Tool for evaluating and analyzing products with LLMs | [Website](https://context.ai/) |
 | **Traces** | - | W&B Traces for AI agent observability | [Website](https://wandb.ai/site/traces) |
 | **Agent Harness** | 3 | Agent evaluation harness and test runner | [Repo](https://github.com/tripleyak/agent-harness) |
+| **NeoMundi Python SDK** | - | Retrieves runtime behavior measurements for instrumented Python AI applications | [Repo](https://github.com/neomundi-io/neomundi-python-sdk) |
 
 ---
 
