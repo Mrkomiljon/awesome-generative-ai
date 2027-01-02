@@ -227,6 +227,7 @@
 | **Agent-S** | 13,395 | Autonomous agent for multi-step software tasks | [Repo](https://github.com/simular-ai/Agent-S) |
 | **Goose** | 58,438 | Open-source, local, extensible AI agent for automating engineering tasks | [Repo](https://github.com/block/goose) |
 | **YYLO** | 70 | Command-line orchestrator for coding agents with typed task, validation, merge, and release-readiness boundaries | [Repo](https://github.com/yylo-dev/yylo) |
+| **claude-kk** | - | Desktop setup client that configures Claude Code in one click; bring your own Anthropic account | [Repo](https://github.com/kk43994/claude-kk) |
 
 ---
 
